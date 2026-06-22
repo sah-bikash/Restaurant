@@ -1,0 +1,42 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Isabella Moreau',
+    role: 'Food Critic, Le Guide',
+    image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80',
+    rating: 5,
+    review: 'AURUM is nothing short of extraordinary. Every dish is a masterpiece, every moment an experience. The wagyu ribeye was the finest I\'ve had outside of Tokyo. Chef Laurent has created something truly magical here.',
+  },
+  {
+    id: 2,
+    name: 'Alexander Chen',
+    role: 'Luxury Travel Editor',
+    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80',
+    rating: 5,
+    review: 'In my twenty years of reviewing fine dining establishments, AURUM stands in a class of its own. The attention to detail, from the impeccable service to the stunning plating, is truly world-class.',
+  },
+  {
+    id: 3,
+    name: 'Victoria St. James',
+    role: 'Gastronomy Enthusiast',
+    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80',
+    rating: 5,
+    review: 'Our anniversary dinner at AURUM was unforgettable. The seven-course tasting menu was a journey through flavors I never knew existed. The ambiance is breathtaking — pure elegance.',
+  },
+  {
+    id: 4,
+    name: 'James Whitmore',
+    role: 'Michelin Inspector (Ret.)',
+    image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80',
+    rating: 5,
+    review: 'The precision in the kitchen at AURUM rivals the world\'s best establishments. Chef Laurent\'s foie gras is sublime, and the wine pairings are expertly curated. A deserving candidate for the highest honors.',
+  },
+  {
+    id: 5,
+    name: 'Sophia Nakamura',
+    role: 'CEO, Luxe Dining Club',
+    image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80',
+    rating: 5,
+    review: 'I host clients at AURUM regularly, and it never fails to impress. The private dining room is exquisite, and the staff anticipates every need. This is hospitality at its absolute finest.',
+  },
+]
